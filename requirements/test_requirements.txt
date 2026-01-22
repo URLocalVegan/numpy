@@ -1,5 +1,5 @@
 Cython
-wheel==0.38.1
+wheel==0.46.2
 setuptools==65.5.1 ; python_version < '3.12'
 setuptools         ; python_version >= '3.12'
 hypothesis==6.104.1
